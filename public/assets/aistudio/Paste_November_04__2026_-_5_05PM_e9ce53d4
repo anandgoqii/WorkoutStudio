@@ -1,0 +1,1291 @@
+# WORKOUTSTUDIO – COMPLETE PRODUCT DEVELOPMENT MASTER PROMPT
+## Google AI Studio | Full-Stack Fitness Platform
+
+---
+
+# 1. PROJECT OVERVIEW
+
+Develop a modern, premium, AI-powered fitness application called **WorkoutStudio**.
+
+WorkoutStudio is a personalised fitness platform that helps users discover, generate, follow and track workout programs based on their individual fitness goals, equipment availability and training preferences.
+
+The platform should combine:
+- AI-powered workout personalisation.
+- Structured fitness programs.
+- Guided workout sessions.
+- Daily workout schedules.
+- Fitness progress tracking.
+- Workout statistics.
+- Fitness challenges and community engagement.
+
+The objective is to create a complete, functional fitness product, not just a collection of static screens.
+
+The application should have two major experiences:
+
+**A. Public Website**
+A marketing landing page that introduces WorkoutStudio, explains its features and encourages users to get started.
+
+**B. WorkoutStudio Application**
+A logged-in user experience where users can personalise their fitness goals, generate workout programs, complete workouts and monitor their progress.
+
+Use the attached screenshots as the primary reference for the existing application flow.
+
+Do not simply copy the screenshots. Improve the visual hierarchy, spacing, consistency, responsiveness and usability while preserving the original design direction.
+
+# 2. PRODUCT POSITIONING
+
+**Product Name:** WorkoutStudio
+
+**Primary Tagline:**
+TRAIN SMARTER. GET STRONGER. YOUR WAY.
+
+**Supporting Message:**
+Your goals. Your equipment. Your personalised workout journey.
+
+**Product Description:**
+
+WorkoutStudio makes fitness personal. Discover workout programs tailored to your goals, follow guided training sessions and track your progress through one intelligent fitness platform.
+
+**Brand Personality:**
+- Modern
+- Energetic
+- Motivational
+- Intelligent
+- Accessible
+- Performance-focused
+- Clean and minimal
+
+The application should appeal to beginners, intermediate users and experienced fitness enthusiasts.
+
+# 3. DESIGN SYSTEM AND VISUAL DIRECTION
+
+Create a consistent design system that is shared across the marketing website and application.
+
+## Colour Palette
+
+Primary Green: #43B52B
+
+Dark Green: #2F951E
+
+Charcoal: #191D1B
+
+Primary Text: #202124
+
+Secondary Text: #858585
+
+Background: #FFFFFF
+
+Light Grey Background: #F5F6F7
+
+Border: #E7E8E9
+
+Success: #43B52B
+
+Use green strategically for:
+- Primary buttons.
+- Selected states.
+- Progress indicators.
+- Active navigation.
+- Completion indicators.
+- AI-related highlights.
+
+Avoid excessive gradients, unnecessary shadows and decorative elements.
+
+## Typography
+
+Use Poppins as the primary font.
+
+Typography direction:
+- Bold and energetic headings.
+- Strong section titles.
+- Clear and readable body text.
+- Compact labels for workout information.
+- Consistent font weights.
+
+Use bold italic typography selectively for large marketing headings, inspired by the supplied reference screens.
+
+## UI Components
+
+Create reusable components for:
+- Primary buttons.
+- Secondary buttons.
+- Navigation.
+- Cards.
+- Workout program cards.
+- Progress bars.
+- Selection cards.
+- Timers.
+- Modals.
+- Dropdowns.
+- Date selectors.
+- Tabs.
+- Statistics cards.
+- Badges.
+- Empty states.
+- Loading states.
+- Toast notifications.
+
+## Design Principles
+
+1. Mobile-first design.
+2. Responsive layouts for mobile, tablet and desktop.
+3. Consistent spacing and alignment.
+4. Rounded cards and buttons.
+5. Clear visual hierarchy.
+6. Minimal navigation.
+7. Accessible text contrast.
+8. Touch-friendly controls.
+9. Consistent interaction patterns.
+
+The design should feel like a premium fitness technology product rather than a generic fitness template.
+
+# 4. PUBLIC WEBSITE – LANDING PAGE
+
+Create a complete public-facing landing page.
+
+The landing page should communicate the product value immediately and encourage visitors to start their personalised fitness journey.
+
+## Section 1: Navigation
+
+Create a clean navigation bar.
+
+Left:
+WorkoutStudio logo.
+
+Navigation:
+- Home
+- How It Works
+- Features
+- Programs
+- About
+
+Right:
+- Log In
+- Get Started
+
+The header should remain accessible while scrolling.
+
+On mobile, use a compact hamburger menu.
+
+## Section 2: Hero Section
+
+Headline:
+
+YOUR FITNESS.
+YOUR GOALS.
+YOUR WAY.
+
+Supporting copy:
+
+Discover a smarter way to train with personalised workout programs built around your goals, fitness level and available equipment.
+
+Primary CTA:
+GET STARTED
+
+Secondary CTA:
+EXPLORE FEATURES
+
+Visual direction:
+- Large premium fitness photography.
+- Show a realistic person training in a modern gym.
+- Include attractive mobile application mockups.
+- Use a clean white background with green highlights.
+- Create a strong editorial-style layout.
+- Make the hero visually impactful.
+
+The hero should immediately communicate personalised fitness.
+
+## Section 3: Problem Statement
+
+Headline:
+
+ONE WORKOUT PLAN DOESN'T FIT EVERYONE.
+
+Copy:
+
+Your fitness goals are personal. Your workout plan should be too.
+
+Highlight three common problems:
+
+1. Generic workout routines.
+2. Training without a clear plan.
+3. Difficulty tracking progress.
+
+Use three simple visual cards with icons.
+
+## Section 4: Introducing WorkoutStudio
+
+Headline:
+
+MEET YOUR PERSONAL FITNESS STUDIO.
+
+Copy:
+
+WorkoutStudio brings personalised workout planning, guided training and progress tracking together in one simple experience.
+
+Highlight:
+
+- Personalised workout recommendations.
+- Structured fitness programs.
+- Guided workout sessions.
+- Progress tracking.
+- Fitness challenges.
+
+Use a large application dashboard mockup.
+
+## Section 5: How It Works
+
+Headline:
+
+YOUR FITNESS JOURNEY IN FOUR SIMPLE STEPS.
+
+Create four steps:
+
+01. Choose Your Goal
+
+Select what you want to achieve.
+
+02. Personalise Your Training
+
+Tell us about your fitness preferences and available equipment.
+
+03. Get Your Workout Plan
+
+Discover personalised workout recommendations.
+
+04. Train and Track Progress
+
+Follow your sessions and monitor your fitness journey.
+
+Use a horizontal process on desktop and vertical steps on mobile.
+
+## Section 6: AI-Powered Personalisation
+
+Headline:
+
+WORKOUTS THAT START WITH YOU.
+
+Copy:
+
+Your workout recommendations should reflect your goals, preferences and training environment.
+
+Show:
+- Weight loss.
+- Strength.
+- Muscle building.
+- Mobility.
+- Cardio.
+- Endurance.
+- General fitness.
+
+Explain how AI can use the user's selected preferences to recommend suitable programs.
+
+Do not claim medical diagnosis or guaranteed fitness outcomes.
+
+## Section 7: Structured Workout Programs
+
+Headline:
+
+A PLAN FOR EVERY FITNESS GOAL.
+
+Show attractive workout program cards.
+
+Each card should display:
+- Program image.
+- Program title.
+- Duration.
+- Difficulty.
+- Training category.
+- Short description.
+- Explore Program CTA.
+
+Include sample programs such as:
+
+- Upper Body Strength.
+- Full Body Fitness.
+- Core & Restore.
+- Strength & Conditioning.
+- Mobility & Flexibility.
+- Cardio Endurance.
+
+Use realistic gym photography.
+
+## Section 8: Guided Workout Experience
+
+Headline:
+
+EVERY SESSION. EVERY REP. EVERY STEP.
+
+Show the workout player interface.
+
+Highlight:
+- Guided workout sessions.
+- Session timers.
+- Exercise tracking.
+- Sets and repetitions.
+- Workout completion.
+- Exercise instructions.
+
+Use actual application UI mockups rather than generic illustrations.
+
+## Section 9: Track Your Progress
+
+Headline:
+
+SEE YOUR PROGRESS. CELEBRATE YOUR WINS.
+
+Show:
+- Workout consistency.
+- Weekly activity.
+- Monthly activity.
+- Completed sessions.
+- Training history.
+- Fitness milestones.
+
+Use attractive charts and statistics.
+
+## Section 10: Arena
+
+Headline:
+
+FITNESS IS BETTER TOGETHER.
+
+Introduce Arena as a future community and motivation experience.
+
+Show:
+- Fitness challenges.
+- Leaderboards.
+- Achievement badges.
+- Community participation.
+
+Only display functional community features when implemented.
+
+## Section 11: Final CTA
+
+Headline:
+
+YOUR NEXT FITNESS CHAPTER STARTS HERE.
+
+Copy:
+
+Start with your goals. Build your routine. Keep getting stronger.
+
+CTA:
+CREATE YOUR WORKOUT PLAN
+
+## Section 12: Footer
+
+Include:
+- WorkoutStudio logo.
+- About.
+- Features.
+- Programs.
+- Contact.
+- Privacy Policy.
+- Terms & Conditions.
+- Social media links.
+
+# 5. APPLICATION – USER ONBOARDING
+
+After clicking Get Started, take users into the onboarding flow.
+
+Use a clean, step-by-step experience with a progress indicator.
+
+## Screen 1: Welcome
+
+Headline:
+
+LET'S PERSONALISE YOUR WORKOUT EXPERIENCE.
+
+Supporting copy:
+
+Elite performance starts with a plan tailored to your body's specific needs and goals.
+
+CTA:
+GET STARTED
+
+## Screen 2: Fitness Goal Selection
+
+Headline:
+
+WHAT'S YOUR MAIN FITNESS GOAL?
+
+Subtitle:
+SELECT ONE FOCUS AREA.
+
+Allow users to select one primary goal.
+
+Options:
+
+1. Weight Loss
+2. Strength
+3. Tone
+4. Mobility & Flexibility
+5. Back/Knee Pain Relief
+6. Gain Muscles
+7. Cardio
+8. Endurance
+9. General Fitness
+10. Senior-Friendly Workouts
+
+Requirements:
+- Use selectable cards.
+- Show an icon for each goal.
+- Clearly indicate selected state.
+- Allow only one primary selection.
+- Continue button should remain disabled until selection.
+
+## Screen 3: Equipment Preference
+
+Headline:
+
+HOW WOULD YOU PRIMARILY TRAIN?
+
+Subtitle:
+SELECT YOUR EQUIPMENT PREFERENCE.
+
+Options:
+
+1. Bodyweight Only
+2. Dumbbells
+3. Basic Equipment
+4. Cable Machine Only
+5. Full Gym
+
+Allow one primary selection.
+
+Show clear icons and selected states.
+
+## Additional Recommended Onboarding Fields
+
+Add optional profile information:
+
+- Name.
+- Age.
+- Fitness experience.
+- Weekly workout availability.
+- Preferred workout duration.
+- Training days.
+- Any relevant physical limitations.
+
+For pain-related goals, include a responsible disclaimer and encourage professional medical guidance where appropriate.
+
+Keep onboarding simple and avoid overwhelming users.
+
+# 6. AI WORKOUT GENERATION
+
+This is the central intelligence of WorkoutStudio.
+
+After onboarding, use the Gemini API to generate personalised workout recommendations.
+
+The AI should consider:
+
+- Primary fitness goal.
+- Age, when provided.
+- Fitness experience.
+- Equipment availability.
+- Weekly training frequency.
+- Preferred session duration.
+- User-selected limitations.
+
+## AI Generation Process
+
+Step 1:
+Collect the user's preferences.
+
+Step 2:
+Send the preferences to the Gemini model through a secure server-side integration.
+
+Step 3:
+Generate suitable workout program recommendations.
+
+Step 4:
+Validate the generated workout structure.
+
+Step 5:
+Display recommended programs in the application.
+
+## Expected AI Output
+
+Each program should contain:
+
+- Program title.
+- Program description.
+- Fitness goal.
+- Duration.
+- Difficulty.
+- Weekly schedule.
+- Daily workout sessions.
+- Exercise names.
+- Exercise instructions.
+- Target muscle groups.
+- Sets.
+- Repetitions or duration.
+- Rest intervals.
+- Equipment required.
+
+The AI must only recommend exercises compatible with the selected equipment.
+
+Do not invent exercise demonstrations or video URLs.
+
+Use a structured JSON response for program generation.
+
+Example structure:
+
+{
+  "programTitle": "Upper Body Strength",
+  "goal": "Strength",
+  "durationWeeks": 4,
+  "difficulty": "Intermediate",
+  "description": "A structured upper-body training program.",
+  "weeks": [
+    {
+      "week": 1,
+      "sessions": [
+        {
+          "sessionTitle": "Upper Body Foundation",
+          "durationMinutes": 40,
+          "exercises": [
+            {
+              "name": "Push Ups",
+              "sets": 3,
+              "reps": 12,
+              "restSeconds": 60,
+              "equipment": "Bodyweight",
+              "instructions": "Maintain a controlled movement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+This is an illustrative schema. Validate the actual output before saving it.
+
+# 7. PROGRAM RECOMMENDATION SCREEN
+
+After successful generation, display:
+
+Small status label:
+AI GENERATION COMPLETE
+
+Main heading:
+
+PROGRAMS BUILT FOR YOU.
+
+Show recommended workout program cards.
+
+Each card should contain:
+
+- Program cover image.
+- Program name.
+- Duration.
+- Difficulty.
+- Program description.
+- Start the Program button.
+- View Details link.
+- Change Goal option.
+
+Include multiple recommendations where available.
+
+Example programs:
+
+1. Upper Body Strength.
+2. Full Body Fitness.
+3. Core & Restore: Post-Natal Tummy Transformation.
+
+The post-natal program must only be recommended when appropriate and should include suitable professional guidance.
+
+Allow users to:
+- Start a program.
+- View program details.
+- Change their goal.
+- Regenerate recommendations.
+- Choose later.
+
+# 8. MAIN APPLICATION DASHBOARD
+
+Create the main logged-in WorkoutStudio dashboard.
+
+The dashboard is the central workspace.
+
+## Header
+
+Left:
+Hamburger navigation.
+
+Centre/left:
+WorkoutStudio logo.
+
+Right:
+- Restart.
+- User profile.
+
+## Date Navigation
+
+Show:
+- Selected date.
+- Previous date.
+- Next date.
+- Calendar selector.
+
+Allow users to navigate workout schedules by date.
+
+## Active Protocol Card
+
+Display:
+
+- Active program name.
+- Program status.
+- Completion percentage.
+- Progress bar.
+
+## Protocol Timeline
+
+Display all scheduled workouts.
+
+Each workout card should include:
+
+- Session number.
+- Session title.
+- Duration.
+- Training category.
+- Start workout action.
+- Completion state.
+
+Example:
+
+01. Gentle Core Activation
+35 MIN · CORE
+
+02. Full Body Reintroduction
+40 MIN · FULL BODY
+
+03. Core & Pelvic Floor Focus
+35 MIN · CORE, PELVIC FLOOR
+
+04. Building Core Stability
+40 MIN · CORE
+
+05. Progressive Full Body
+45 MIN · FULL BODY
+
+06. Core & Oblique Awakening
+35 MIN · CORE, OBLIQUES
+
+07. Core Strength & Endurance
+45 MIN · FULL BODY
+
+08. Functional Full Body Integration
+50 MIN · FULL BODY
+
+Use realistic sample content for initial development.
+
+Users should be able to open a session and start the workout.
+
+# 9. BOTTOM NAVIGATION
+
+Create a consistent bottom navigation for mobile.
+
+Five main navigation items:
+
+1. DASH
+2. PLANS
+3. CREATE
+4. STATS
+5. ARENA
+
+The central Create action should be visually prominent.
+
+### DASH
+
+User's active workout dashboard.
+
+### PLANS
+
+Workout program management.
+
+### CREATE
+
+Generate a new personalised workout program.
+
+### STATS
+
+Fitness progress and performance analytics.
+
+### ARENA
+
+Challenges, achievements and community.
+
+On desktop, use an appropriate sidebar or responsive navigation pattern.
+
+# 10. PLANS MODULE
+
+Create a dedicated Plans section.
+
+Include tabs:
+
+- Active.
+- Upcoming.
+- Completed.
+- Saved.
+
+Each program card should show:
+
+- Program name.
+- Duration.
+- Difficulty.
+- Completion percentage.
+- Training schedule.
+- Program status.
+
+Actions:
+- Resume Program.
+- View Details.
+- Restart Program.
+- Change Program.
+- Save Program.
+
+Maintain a proper workout history.
+
+# 11. WORKOUT PLAYER
+
+Develop a functional workout player.
+
+This should be one of the most polished experiences in the application.
+
+## Workout Player Header
+
+Include:
+
+- Information icon.
+- Session progress.
+- Close button.
+
+## Session Timer
+
+Display a large countdown timer.
+
+Example:
+44:41
+
+The timer should:
+- Start when the workout starts.
+- Pause when the user pauses.
+- Resume correctly.
+- Stop when the session is completed or exited.
+
+## Workout Visual
+
+Show a large exercise image or demonstration area.
+
+## Workout Information
+
+Display:
+- Program name.
+- Session title.
+- Exercise name.
+- Exercise instructions.
+
+## Set Tracking
+
+Show selectable rows:
+
+Set 1: 12 Reps
+
+Set 2: 12 Reps
+
+Set 3: 12 Reps
+
+Allow users to mark each set as completed.
+
+Show completed states clearly.
+
+## Workout Controls
+
+Include:
+- Pause.
+- Resume.
+- Rest timer.
+- Next exercise.
+- Previous exercise.
+- Finish workout.
+
+Do not allow accidental session completion.
+
+Ask for confirmation before exiting an active workout.
+
+# 12. WORKOUT COMPLETION AND REFLECTION
+
+After a user completes the session, display a completion experience.
+
+Use a premium visual layout.
+
+Headline:
+
+PROGRAM COMPLETION & REFLECTION
+
+Supporting message:
+
+Great work! You've completed today's training session.
+
+Display:
+- Session duration.
+- Exercises completed.
+- Sets completed.
+- Repetitions completed.
+- Completion percentage.
+
+Include optional feedback:
+
+How did this workout feel?
+
+- Easy.
+- Just Right.
+- Challenging.
+
+CTA:
+FINISH WORKOUT
+
+After completion:
+- Save the session.
+- Update workout history.
+- Update program progress.
+- Update statistics.
+- Show the completion confirmation.
+
+# 13. STATS MODULE
+
+Create a dedicated fitness analytics dashboard.
+
+The objective is to make fitness progress easy to understand.
+
+## Overview Cards
+
+Display:
+
+- Total Workouts.
+- Total Training Time.
+- Weekly Activity.
+- Program Completion.
+
+## Analytics
+
+Include:
+
+- Weekly workout activity chart.
+- Monthly workout activity.
+- Training consistency.
+- Workout duration trends.
+- Completed sessions.
+- Goal progress.
+
+Use simple, clean charts.
+
+Provide date filters:
+- This Week.
+- This Month.
+- Last 3 Months.
+- All Time.
+
+All statistics must be calculated from actual saved workout records.
+
+Do not use fabricated statistics in a real user account.
+
+# 14. ARENA MODULE
+
+Create an engaging fitness community area.
+
+This module can initially be developed with demo content and functional UI states.
+
+Include:
+
+## Challenges
+
+Examples:
+- 7-Day Fitness Challenge.
+- 10,000 Steps Challenge.
+- 30-Day Strength Challenge.
+- Weekly Workout Streak.
+
+## Leaderboard
+
+Display:
+- User rank.
+- Username.
+- Completed workouts.
+- Points.
+- Achievement status.
+
+## Achievements
+
+Examples:
+- First Workout.
+- 7-Day Streak.
+- Consistency Champion.
+- Strength Builder.
+- Program Finisher.
+
+Include progress indicators for achievements.
+
+Clearly identify demo challenges and rankings until real community data is connected.
+
+# 15. USER PROFILE AND SETTINGS
+
+Create a profile management area.
+
+Include:
+
+- Profile photo.
+- Name.
+- Age.
+- Fitness goal.
+- Experience level.
+- Equipment preferences.
+- Training availability.
+- Workout history.
+
+Settings:
+
+- Edit Profile.
+- Change Fitness Goal.
+- Update Equipment.
+- Notification Preferences.
+- Workout Reminders.
+- Account Settings.
+- Privacy Policy.
+- Terms & Conditions.
+- Log Out.
+
+Allow users to update their preferences and regenerate workout recommendations.
+
+# 16. APPLICATION ARCHITECTURE
+
+Develop using a clean, maintainable component-based architecture.
+
+Preferred stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Responsive component architecture.
+
+AI:
+- Google Gemini API.
+- Structured JSON generation.
+- Secure server-side API integration.
+
+Backend:
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Cloud Functions or equivalent secure server-side API.
+
+Hosting:
+- Google AI Studio development environment.
+- Production deployment should be deployment-ready.
+
+If Firebase is not connected during initial development, use a clearly separated local demo data layer.
+
+Do not expose Gemini API keys in frontend code.
+
+## Suggested Project Structure
+
+src/
+  components/
+    common/
+    navigation/
+    cards/
+    charts/
+    workout/
+    onboarding/
+
+  pages/
+    LandingPage/
+    Login/
+    Onboarding/
+    Recommendations/
+    Dashboard/
+    Plans/
+    WorkoutPlayer/
+    Completion/
+    Stats/
+    Arena/
+    Profile/
+
+  services/
+    geminiService.ts
+    authService.ts
+    workoutService.ts
+    statsService.ts
+
+  hooks/
+  context/
+  types/
+  utils/
+  data/
+  styles/
+
+Use reusable components and maintain separation between UI, business logic and data services.
+
+# 17. DATA MANAGEMENT
+
+Create suitable data models for:
+
+User:
+- User ID.
+- Name.
+- Email.
+- Profile information.
+- Fitness goals.
+- Equipment preferences.
+- Experience level.
+- Training preferences.
+
+Workout Program:
+- Program ID.
+- User ID.
+- Program title.
+- Description.
+- Duration.
+- Difficulty.
+- Goal.
+- Weekly schedule.
+- Exercises.
+- Creation date.
+- Status.
+
+Workout Session:
+- Session ID.
+- Program ID.
+- Date.
+- Exercises.
+- Sets.
+- Repetitions.
+- Duration.
+- Completion status.
+
+Workout History:
+- User ID.
+- Session ID.
+- Completed date.
+- Total duration.
+- Completion percentage.
+- User feedback.
+
+Achievement:
+- Achievement ID.
+- User ID.
+- Achievement title.
+- Progress.
+- Completion status.
+
+Maintain proper relationships between users, programs and workout sessions.
+
+# 18. FUNCTIONAL REQUIREMENTS
+
+The application must be interactive and functional.
+
+Implement these user journeys:
+
+Journey 1: New User
+
+Landing Page → Get Started → Onboarding → Select Goal → Select Equipment → AI Generation → Recommendations → Start Program → Dashboard.
+
+Journey 2: Returning User
+
+Login → Dashboard → Select Workout → Workout Player → Complete Session → Update Progress.
+
+Journey 3: New Program
+
+Dashboard → Create → Update Preferences → Generate Program → View Recommendations → Start Program.
+
+Journey 4: Progress Tracking
+
+Dashboard → Stats → Select Date Range → View Workout Analytics.
+
+Journey 5: Program Management
+
+Plans → Select Program → View Details → Resume or Restart.
+
+Ensure all navigation, CTAs, cards, selection states and forms work.
+
+Do not create buttons that look functional but do nothing.
+
+# 19. RESPONSIVE DESIGN
+
+Support the following layouts:
+
+Mobile:
+- 375px to 430px.
+- Bottom navigation.
+- Full-width cards.
+- Touch-friendly controls.
+- Compact workout player.
+
+Tablet:
+- 768px to 1024px.
+- Adaptive card grids.
+- Balanced navigation.
+- Flexible layouts.
+
+Desktop:
+- 1280px and above.
+- Wider dashboard.
+- Sidebar navigation.
+- Multi-column program layouts.
+- Full-width workout experience where appropriate.
+
+The landing page must be responsive independently of the application dashboard.
+
+# 20. UX AND INTERACTION GUIDELINES
+
+Prioritise simple and intuitive interactions.
+
+Important requirements:
+
+- Show loading states during AI generation.
+- Show meaningful error messages.
+- Validate user inputs.
+- Display success messages.
+- Preserve user progress.
+- Avoid unnecessary confirmation steps.
+- Make selected states visually obvious.
+- Provide empty states when there are no saved programs.
+- Provide skeleton loaders for content loading.
+- Handle failed AI generation gracefully.
+- Allow users to retry generation.
+- Save workout progress appropriately.
+- Support keyboard navigation and accessibility.
+
+Use realistic content rather than placeholder lorem ipsum.
+
+# 21. AI SAFETY AND FITNESS RESPONSIBILITY
+
+WorkoutStudio is a fitness planning and workout guidance product, not a medical diagnosis application.
+
+Implement these principles:
+
+- Do not diagnose medical conditions.
+- Do not promise guaranteed weight loss or muscle gain.
+- Respect equipment limitations.
+- Respect user-selected physical limitations.
+- Avoid recommending exercises that conflict with disclosed limitations.
+- Include appropriate professional guidance for pain, injury, pregnancy and post-natal programs.
+- Provide an option to stop a workout if the user experiences discomfort.
+- Clearly communicate that AI recommendations should be reviewed and adjusted according to individual needs.
+
+# 22. DEVELOPMENT PHASES
+
+Build the product in an organised sequence.
+
+## Phase 1 – Foundation
+
+- Create project architecture.
+- Establish design system.
+- Create responsive navigation.
+- Develop landing page.
+- Create reusable components.
+
+## Phase 2 – Onboarding
+
+- Welcome screen.
+- Fitness goal selection.
+- Equipment selection.
+- User profile setup.
+- Preference management.
+
+## Phase 3 – AI Personalisation
+
+- Gemini API integration.
+- AI workout generation.
+- Structured response validation.
+- Program recommendations.
+- Program details.
+
+## Phase 4 – Core Application
+
+- Dashboard.
+- Active protocol.
+- Workout timeline.
+- Plans module.
+- Workout player.
+- Completion screen.
+
+## Phase 5 – Engagement
+
+- Stats.
+- Progress tracking.
+- Arena.
+- Achievements.
+- Challenges.
+
+## Phase 6 – Backend and Testing
+
+- Authentication.
+- Firestore integration.
+- Data persistence.
+- API security.
+- Responsive testing.
+- Functional testing.
+- Error handling.
+
+# 23. IMPORTANT IMPLEMENTATION INSTRUCTIONS
+
+1. Build a complete application, not a static UI prototype.
+
+2. Use the attached screenshots as visual references for the existing product.
+
+3. Preserve the original WorkoutStudio green and white visual identity.
+
+4. Improve the typography, visual hierarchy and spacing.
+
+5. Maintain a consistent design system throughout the application.
+
+6. Do not remove existing functionality while redesigning the interface.
+
+7. Build reusable components instead of duplicating UI code.
+
+8. Make every primary button and navigation item functional.
+
+9. Use realistic fitness images and appropriate exercise imagery.
+
+10. Do not use unrelated stock photography.
+
+11. Do not generate fake workout statistics for real user accounts.
+
+12. Keep AI generation separate from predefined sample workout programs.
+
+13. Use demo data only when backend services are not connected, and clearly identify it as demo data.
+
+14. Do not expose API credentials in client-side code.
+
+15. Keep the application scalable for future modules.
+
+16. Do not attempt to build every module in one unreviewed implementation. Complete each development phase, test it and preserve the existing working features before moving forward.
+
+# 24. FINAL EXPECTED OUTPUT
+
+Deliver a polished, responsive WorkoutStudio application with:
+
+- A professional marketing landing page.
+- A complete onboarding experience.
+- Personalised AI workout generation.
+- Workout recommendations.
+- An interactive fitness dashboard.
+- Structured workout programs.
+- Workout player with timer and set tracking.
+- Workout completion and reflection.
+- Plans management.
+- Fitness analytics.
+- Arena and challenges.
+- User profile and settings.
+- Consistent reusable design system.
+- Secure and scalable backend architecture.
+
+**The final experience should feel like a premium fitness technology platform that is simple enough for beginners and powerful enough for regular fitness enthusiasts.**
+
+The most important objective is to create an application that helps people move from choosing a fitness goal to following a structured workout plan and tracking their progress in one seamless experience.
+
+Build with product quality, visual consistency, usability and scalability as the primary priorities.

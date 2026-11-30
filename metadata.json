@@ -1,0 +1,6 @@
+{
+  "name": "WorkoutStudio",
+  "description": "AI-powered personalised fitness platform that helps users discover, generate, follow and track custom workout programs based on individual fitness goals, equipment, and schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

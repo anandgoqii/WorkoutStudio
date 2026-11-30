@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-ws-green: #43B52B;
+  --color-ws-green-dark: #2F951E;
+  --color-ws-charcoal: #191D1B;
+  --color-ws-text: #202124;
+  --color-ws-muted: #858585;
+  --color-ws-light: #F5F6F7;
+  --color-ws-border: #E7E8E9;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #202124;
+  background-color: #ffffff;
+  overflow-x: clip;
+}
+
+/* Custom scrollbar for horizontal date list and timeline */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E7E8E9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #858585;
+}
