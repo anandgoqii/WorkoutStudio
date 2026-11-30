@@ -57,7 +57,7 @@ export const ProgramPreviewPhone: React.FC<ProgramPreviewPhoneProps> = ({
               <Dumbbell className="w-6 h-6" />
             </div>
             <img
-              src="/src/assets/images/program_strength_builder_1794812339232.jpg"
+              src="/assets/images/program_strength_builder_1794812339232.jpg"
               alt="Strength Builder program"
               referrerPolicy="no-referrer"
               className="relative z-10 w-full h-full object-cover object-top"

@@ -72,7 +72,7 @@ export const SolutionAppMockup: React.FC<SolutionAppMockupProps> = ({
               <div className="relative mt-2.5 rounded-2xl overflow-hidden bg-[#191D1B] text-white h-[126px] shadow-md">
                 <div className="absolute inset-0 flex items-center justify-end opacity-90">
                   <img
-                    src="/src/assets/images/program_strength_builder_1794812339232.jpg"
+                    src="/assets/images/program_strength_builder_1794812339232.jpg"
                     alt="Strength Builder program"
                     referrerPolicy="no-referrer"
                     className="w-[62%] h-full object-cover object-top"

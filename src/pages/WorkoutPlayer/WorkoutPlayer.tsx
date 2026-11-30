@@ -147,10 +147,10 @@ export const WorkoutPlayer: React.FC = () => {
   // Image selection based on program/category
   const exerciseImage =
     session.category.includes('CORE')
-      ? '/src/assets/images/workout_core_restore_1793792183444.jpg'
+      ? '/assets/images/workout_core_restore_1793792183444.jpg'
       : session.category.includes('UPPER')
-      ? '/src/assets/images/workout_upper_body_1793792183165.jpg'
-      : '/src/assets/images/workout_full_body_1793792183786.jpg';
+      ? '/assets/images/workout_upper_body_1793792183165.jpg'
+      : '/assets/images/workout_full_body_1793792183786.jpg';
 
   return (
     <div className="fixed inset-0 z-50 bg-[#191D1B] text-white flex flex-col overflow-hidden">

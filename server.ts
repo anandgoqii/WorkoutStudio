@@ -64,7 +64,7 @@ async function startServer() {
           difficulty: experience,
           durationWeeks: 4,
           description: `A scientifically structured ${experience.toLowerCase()} training program optimized for ${goal.toLowerCase()} utilizing ${equipment.toLowerCase()}${limitations ? ` with modifications for: ${limitations}` : ''}.`,
-          coverImage: '/src/assets/images/workout_upper_body_1793792183165.jpg',
+          coverImage: '/assets/images/workout_upper_body_1793792183165.jpg',
           status: 'upcoming',
           completionPercentage: 0,
           isAiGenerated: true,
@@ -163,7 +163,7 @@ async function startServer() {
           difficulty: experience === 'Advanced' ? 'Advanced' : 'Intermediate',
           durationWeeks: 4,
           description: `An athletic complementary track focusing on total-body movement velocity, joint mobility, and conditioning density.`,
-          coverImage: '/src/assets/images/workout_full_body_1793792183786.jpg',
+          coverImage: '/assets/images/workout_full_body_1793792183786.jpg',
           status: 'upcoming',
           completionPercentage: 0,
           isAiGenerated: true,
@@ -310,9 +310,9 @@ Special Safety & Quality Instructions:
 
       // Map to full WorkoutProgram schema with cover images and IDs
       const coverImages = [
-        '/src/assets/images/workout_upper_body_1793792183165.jpg',
-        '/src/assets/images/workout_full_body_1793792183786.jpg',
-        '/src/assets/images/workout_core_restore_1793792183444.jpg',
+        '/assets/images/workout_upper_body_1793792183165.jpg',
+        '/assets/images/workout_full_body_1793792183786.jpg',
+        '/assets/images/workout_core_restore_1793792183444.jpg',
       ];
 
       const finalizedPrograms = parsed.map((p, idx) => ({

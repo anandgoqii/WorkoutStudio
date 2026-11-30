@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useWorkout } from '../../context/WorkoutContext';
+import { samplePrograms } from '../../data/mockData';
 import {
   FitnessGoal,
   EquipmentPreference,
@@ -122,6 +123,10 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({ isOpen, onClos
         body: JSON.stringify(payload),
       });
 
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+
       const data = await res.json();
 
       if (data && data.programs && data.programs.length > 0) {
@@ -130,10 +135,32 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({ isOpen, onClos
       } else {
         throw new Error('No programs returned');
       }
-    } catch (err) {
-      console.error('Generation error:', err);
-      // Fallback is handled server-side, but if network error occurs:
-      addToast('warning', 'Notice', 'Connecting via clinical fallback model.');
+    } catch {
+      const now = Date.now();
+      const baseMatches = samplePrograms.filter(
+        (p) => p.goal === selectedGoal || p.equipment === selectedEquipment
+      );
+      const sourceList = baseMatches.length >= 2 ? baseMatches.slice(0, 2) : samplePrograms.slice(0, 2);
+      const fallbackPrograms: WorkoutProgram[] = sourceList.map((prog, index) => ({
+        ...prog,
+        id: `prog_custom_${now}_${index}`,
+        title: index === 0 ? `${selectedGoal} Blueprint (${selectedEquipment})` : prog.title,
+        goal: selectedGoal,
+        equipment: selectedEquipment,
+        difficulty: experience,
+        status: 'upcoming',
+        completionPercentage: 0,
+        createdAt: new Date().toISOString().split('T')[0],
+        sessions: prog.sessions.slice(0, Math.max(2, Math.min(weeklyDays, prog.sessions.length))).map((s, sIdx) => ({
+          ...s,
+          id: `sess_custom_${now}_${index}_${sIdx}`,
+          programId: `prog_custom_${now}_${index}`,
+          durationMinutes: duration,
+          completed: false,
+          completedDate: undefined,
+        })),
+      }));
+      setGeneratedPrograms(fallbackPrograms);
       setStep(6);
     } finally {
       setIsGenerating(false);

@@ -21,21 +21,21 @@ export const AutoScrollingAppScreen: React.FC<AutoScrollingAppScreenProps> = ({
       title: 'SINTU MONDAL TEST PROGRAM',
       duration: '4 WEEKS',
       difficulty: 'INTERMEDIATE',
-      image: '/src/assets/images/workout_full_body_1793792183786.jpg',
+      image: '/assets/images/workout_full_body_1793792183786.jpg',
     },
     {
       id: 'prog_rebound',
       title: 'REBOUND & REBUILD: FULL BODY RECOVERY',
       duration: '4 WEEKS',
       difficulty: 'INTERMEDIATE',
-      image: '/src/assets/images/workout_core_restore_1793792183444.jpg',
+      image: '/assets/images/workout_core_restore_1793792183444.jpg',
     },
     {
       id: 'prog_upper_strength',
       title: 'UPPER BODY STRENGTH',
       duration: '4 WEEKS',
       difficulty: 'INTERMEDIATE',
-      image: '/src/assets/images/workout_upper_body_1793792183165.jpg',
+      image: '/assets/images/workout_upper_body_1793792183165.jpg',
     },
   ];
 
