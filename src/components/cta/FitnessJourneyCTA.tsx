@@ -62,7 +62,7 @@ export const FitnessJourneyCTA: React.FC = () => {
     <section
       ref={sectionRef}
       id="get-started"
-      className="relative pb-16 sm:pb-20 lg:py-24 bg-[#0D1612] text-white overflow-hidden"
+      className="relative pb-16 sm:pb-20 lg:py-24 2xl:py-32 bg-[#0D1612] text-white overflow-hidden"
     >
       {/* Mobile & Tablet Top Athlete Showcase (frames both athletes cleanly without text overlap) */}
       <div className="lg:hidden relative w-full h-[240px] sm:h-[310px] overflow-hidden">
@@ -93,7 +93,7 @@ export const FitnessJourneyCTA: React.FC = () => {
             setBgSrc(FALLBACK_BG_URL);
           }
         }}
-        className="pointer-events-none hidden lg:block absolute inset-0 w-full h-full object-cover object-right xl:object-center"
+        className="pointer-events-none hidden lg:block absolute inset-0 w-full h-full object-cover object-[right_top] xl:object-top"
       />
 
       {/* Desktop Left-Side Readability Scrim */}

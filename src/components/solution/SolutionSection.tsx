@@ -35,25 +35,28 @@ export const SolutionSection: React.FC = () => {
     <section
       ref={sectionRef}
       id="features"
-      className="relative py-16 sm:py-20 lg:py-28 bg-white border-b border-[#E7E8E9] overflow-hidden"
+      className="relative py-16 sm:py-20 lg:py-28 2xl:py-36 bg-white border-b border-[#E7E8E9] overflow-hidden"
     >
       {/* Desktop Full-Bleed Background Image (Pale-Green Circle, Ground Wave & Athlete on Right) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none hidden lg:block absolute inset-0 z-0"
+        className="pointer-events-none hidden lg:flex justify-end items-end absolute inset-0 z-0 bg-white overflow-hidden"
       >
-        <img
-          src={bgSrc}
-          alt=""
-          referrerPolicy="no-referrer"
-          onError={() => {
-            if (bgSrc !== FALLBACK_SOLUTION_BG) {
-              setBgSrc(FALLBACK_SOLUTION_BG);
-            }
-          }}
-          className="w-full h-full object-cover object-[80%_bottom] xl:object-right-bottom"
-        />
-        <div className="absolute inset-y-0 left-0 w-[48%] bg-gradient-to-r from-white via-white/92 to-transparent" />
+        <div className="relative h-full shrink-0">
+          <img
+            src={bgSrc}
+            alt=""
+            referrerPolicy="no-referrer"
+            onError={() => {
+              if (bgSrc !== FALLBACK_SOLUTION_BG) {
+                setBgSrc(FALLBACK_SOLUTION_BG);
+              }
+            }}
+            className="h-full w-auto max-w-none block select-none"
+          />
+          <div className="absolute inset-y-0 left-0 w-44 bg-gradient-to-r from-white via-white/80 to-transparent" />
+        </div>
+        <div className="absolute inset-y-0 left-0 w-[44%] bg-gradient-to-r from-white via-white/92 to-transparent" />
       </div>
 
       <div className="relative z-10 max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-12">
