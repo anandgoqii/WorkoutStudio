@@ -11,6 +11,7 @@ const FOOTER_NAV_ITEMS = [
   { id: 'how-it-works', label: 'How It Works', href: '#how-it-works' },
   { id: 'programs', label: 'Programs', href: '#programs' },
   { id: 'track-progress', label: 'Progress', href: '#track-progress' },
+  { id: 'p2p-sharing', label: 'Train Together', href: '#p2p-sharing' },
 ] as const;
 
 export const SiteFooter: React.FC = () => {

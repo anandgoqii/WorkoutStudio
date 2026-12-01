@@ -77,6 +77,12 @@ export const HeroNavigation: React.FC = () => {
           >
             Progress
           </a>
+          <a
+            href="#p2p-sharing"
+            className="hover:text-[#191D1B] transition-colors whitespace-nowrap shrink-0"
+          >
+            Train Together
+          </a>
         </nav>
 
         {/* Right: Language selector + Log In + Start Free */}
@@ -181,6 +187,13 @@ export const HeroNavigation: React.FC = () => {
               className="py-2 px-3 rounded-xl hover:bg-[#F5F6F7]"
             >
               Progress
+            </a>
+            <a
+              href="#p2p-sharing"
+              onClick={() => setMobileMenuOpen(false)}
+              className="py-2 px-3 rounded-xl hover:bg-[#F5F6F7]"
+            >
+              Train Together
             </a>
 
             <div className="pt-2 border-t border-[#E7E8E9] flex flex-col gap-2">

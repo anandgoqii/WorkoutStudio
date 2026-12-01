@@ -11,6 +11,7 @@ const LANDING_NAV_ITEMS = [
   { id: 'how-it-works', label: 'How It Works', href: '#how-it-works' },
   { id: 'programs', label: 'Programs', href: '#programs' },
   { id: 'track-progress', label: 'Progress', href: '#track-progress' },
+  { id: 'p2p-sharing', label: 'Train Together', href: '#p2p-sharing' },
 ] as const;
 
 export const Header: React.FC = () => {
@@ -128,7 +129,7 @@ export const Header: React.FC = () => {
         </div>
 
         {/* Zone 2: Navigation Links */}
-        <nav className="hidden md:flex items-center gap-4 lg:gap-7 xl:gap-8 text-xs lg:text-sm font-semibold text-[#858585]">
+        <nav className="hidden md:flex items-center gap-3.5 lg:gap-6 xl:gap-7 text-xs lg:text-sm font-semibold text-[#858585]">
           {!isAppView ? (
             <>
               {LANDING_NAV_ITEMS.map((item) => {

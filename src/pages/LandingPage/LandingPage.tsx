@@ -6,6 +6,9 @@ import { HowItWorksSection } from '../../components/howItWorks/HowItWorksSection
 import { ExploreProgramsSection } from '../../components/programs/ExploreProgramsSection';
 import { WorkoutExperienceSection } from '../../components/experience/WorkoutExperienceSection';
 import { TrackProgressSection } from '../../components/progress/TrackProgressSection';
+import { P2PSharingSection } from '../../components/p2p/P2PSharingSection';
+import { HowP2PWorksSection } from '../../components/p2p/HowP2PWorksSection';
+import { CoachesTrainersSection } from '../../components/coaches/CoachesTrainersSection';
 import { RealResultsSection } from '../../components/results/RealResultsSection';
 import { FitnessJourneyCTA } from '../../components/cta/FitnessJourneyCTA';
 import { SiteFooter } from '../../components/common/SiteFooter';
@@ -34,10 +37,19 @@ export const LandingPage: React.FC = () => {
       {/* 7. Track Your Progress (Visualise Consistency, Completed Workouts and Improvements.) */}
       <TrackProgressSection />
 
-      {/* 8. Real People. Real Progress. (Member Results & Social Proof) */}
+      {/* 8. Player-to-Player (P2P) Workout Sharing */}
+      <P2PSharingSection />
+
+      {/* 9. How P2P Works 4-Step Workflow */}
+      <HowP2PWorksSection />
+
+      {/* 10. Coaches & Trainers (TRAINER-LED FITNESS) */}
+      <CoachesTrainersSection />
+
+      {/* 11. Real People. Real Progress. (Member Results & Social Proof) */}
       <RealResultsSection />
 
-      {/* 9. Your Fitness Journey Starts Here CTA */}
+      {/* 12. Your Fitness Journey Starts Here CTA */}
       <FitnessJourneyCTA />
 
       {/* Shared Footer */}
